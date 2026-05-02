@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tsumu(積)— AIエージェントを用いた、静寂のためのエージェント。1日3分、あなたの色を聞く。受け取った言葉は、誰かの朝の灯火になる。">
+<meta property="og:title" content="積 Tsumu">
+<meta property="og:description" content="AIが、考える時代。あなたが、考えなくなる時代。— 加速器を作った者は、ブレーキも作る。">
+<meta property="og:type" content="website">
+<title>積 Tsumu — 静寂のためのエージェント</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<main>
+  <header class="hero">
+    <h1 class="title">積</h1>
+    <p class="reading">Tsumu</p>
+    <p class="lead">AIが、考える時代。<br>あなたが、考えなくなる時代。</p>
+    <p class="lead-sub">加速器を作った者は、ブレーキも作る。</p>
+  </header>
+
+  <section class="intro">
+    <p>
+      <strong>Tsumu</strong>(積)は、AIエージェントを用いた「静寂のためのエージェント」。
+      1日3分、あなたの色を聞く。あなたの言葉を受け取る。
+      受け取った言葉は、誰かの朝の灯火になる。
+    </p>
+    <p>
+      そして毎四半期、世界中で積まれた徳が、現実の寄付として社会に還る。
+    </p>
+  </section>
+
+  <section class="pitch">
+    <h2>ピッチ資料</h2>
+    <ul class="pitch-list">
+      <li>
+        <a href="/pitch.html">
+          <span class="label">フル版</span>
+          <span class="desc">22 枚 / 5 分の本編ピッチ</span>
+        </a>
+      </li>
+      <li>
+        <a href="/pitch-2min.html">
+          <span class="label">2 分版</span>
+          <span class="desc">短縮版、ライトニングトーク用</span>
+        </a>
+      </li>
+      <li>
+        <a href="/pitch-story.html">
+          <span class="label">ストーリー版</span>
+          <span class="desc">あかりの30日 — 体験ナラティブ</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="demo">
+    <h2>デモ録画</h2>
+    <p class="placeholder">
+      近日公開。<br>
+      <small>(録画完了後、`/assets/demo.mp4` として埋め込みます)</small>
+    </p>
+  </section>
+
+  <section class="onchain">
+    <h2>オンチェーン(Sui Testnet)で動いているもの</h2>
+    <p class="onchain-lead">
+      Tsumu は構想ではなく、Sui Testnet 上で実際に稼働しているプロダクトです。
+      下記オブジェクトは Sui Explorer で確認できます。
+    </p>
+    <dl class="objects">
+      <dt>Package(v1, 型 ID)</dt>
+      <dd><a href="https://suiscan.xyz/testnet/object/0xbb218662a9d57c7098974bd1b687767a5d2dd57fc1cc2599d8dcf71e2e2a7f02" target="_blank" rel="noopener">0xbb21…7f02</a></dd>
+
+      <dt>Package(v2, 関数呼び出し)</dt>
+      <dd><a href="https://suiscan.xyz/testnet/object/0xe82b4a3665e6e9aa9c3067366b801f7e4a56e3f2bd1f314bc8d138a5e0582f43" target="_blank" rel="noopener">0xe82b…2f43</a></dd>
+
+      <dt>World Pulse(共有オブジェクト)</dt>
+      <dd><a href="https://suiscan.xyz/testnet/object/0x5fed66c7f90aa9856e25da762f3851eae65ee9ef3fd516b7658d2d4bf73defc2" target="_blank" rel="noopener">0x5fed…defc2</a></dd>
+
+      <dt>Lantern Pool(共有オブジェクト)</dt>
+      <dd><a href="https://suiscan.xyz/testnet/object/0x7719d9085533b02bd98177154ba8fd11031a08b3050b59aed6fa6ea3ef5b6ba5" target="_blank" rel="noopener">0x7719…6ba5</a></dd>
+
+      <dt>Mint Authority(エージェント所有)</dt>
+      <dd><a href="https://suiscan.xyz/testnet/object/0xee237372e355dfc1508d2e96107c149e0385cf2bb1387a3a2ce7eb4869a4611e" target="_blank" rel="noopener">0xee23…611e</a></dd>
+
+      <dt>エージェントウォレット</dt>
+      <dd><a href="https://suiscan.xyz/testnet/account/0x4b18aaafa7b8c8e60bdd9e97ca79a86b93a947c0dbb30e79e66a7105c6f75bac" target="_blank" rel="noopener">0x4b18…5bac</a></dd>
+    </dl>
+  </section>
+
+  <section class="design">
+    <h2>設計の中心にある約束</h2>
+    <ul class="promises">
+      <li>比較しない(No Ranking)</li>
+      <li>強要しない(命令口調をエージェントから消す)</li>
+      <li>邪魔しない(push は1日3回まで、それも条件付き)</li>
+      <li>隠さない(全ての徳は Sui object として確認できる)</li>
+    </ul>
+  </section>
+
+  <section class="why">
+    <h2>なぜ Sui か</h2>
+    <ul class="why-list">
+      <li><strong>zkLogin</strong> ── Google ログインで即ウォレット。seed phrase ゼロ。</li>
+      <li><strong>Sponsored Transactions</strong> ── ガス代を dApp が肩代わり。ユーザーは無料。</li>
+      <li><strong>Object-centric model</strong> ── 「坐の庭」「灯火」「未来の種」が、それぞれ固有の意味を持つオブジェクト。</li>
+    </ul>
+    <blockquote class="quote">
+      Speed is for stopping. Gas-less is for grace.
+    </blockquote>
+  </section>
+
+  <section class="rings">
+    <h2>集合徳の三輪</h2>
+    <pre class="rings-art">
+       🪷    自分のため (個)        ← 坐の庭(Sui object として永続所有)
+      🪷🪷   二人のため (対)        ← 灯火プール(匿名 reflection の図書館)
+     🪷🪷🪷  社会のため (集合)      ← 四半期ごとの DAO 寄付投票(将来構想)
+    </pre>
+    <p class="rings-note">
+      あなたが座った3分が、子ども食堂の食卓を支える。
+    </p>
+  </section>
+
+  <footer>
+    <p>
+      実装リポジトリ: <a href="https://github.com/kou-uni/toku-wo-tsumu" target="_blank" rel="noopener">github.com/kou-uni/toku-wo-tsumu</a><br>
+      このサイト: <a href="https://github.com/kou-uni/toku-site" target="_blank" rel="noopener">github.com/kou-uni/toku-site</a>
+    </p>
+    <p class="credit">
+      日本 Web3/AI ハッカソン提出作 — 2026年5月<br>
+      設計・実装: ユーザー本人 + Claude(Anthropic) / コラボレーター AI: OpenClaw / ブロックチェーン基盤: Sui (Mysten Labs)
+    </p>
+  </footer>
+</main>
+
+</body>
+</html>
